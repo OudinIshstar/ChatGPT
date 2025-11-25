@@ -1,0 +1,8 @@
+{
+  "token_hmac_secret_key": "changeme",
+  "api_key": "changeme",
+  "admin": true,
+  "admin_password": "changeme",
+  "admin_secret": "changeme",
+  "allowed_origins": ["*"]
+}
