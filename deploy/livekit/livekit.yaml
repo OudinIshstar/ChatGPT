@@ -1,0 +1,26 @@
+api_key: ${LIVEKIT_API_KEY:-changeme}
+api_secret: ${LIVEKIT_API_SECRET:-changeme}
+webhooks:
+  api_key: ${LIVEKIT_API_KEY:-changeme}
+  api_secret: ${LIVEKIT_API_SECRET:-changeme}
+rtc:
+  tcp_port: 7881
+  port_range_start: 7882
+  port_range_end: 7982
+  use_external_ip: true
+keys:
+  default:
+    key: ${LIVEKIT_API_KEY:-changeme}
+    secret: ${LIVEKIT_API_SECRET:-changeme}
+turn:
+  enabled: true
+  domain: turn.tarotyx.com
+  port_range_start: 3478
+  port_range_end: 3498
+  tls_port_range_start: 5349
+  tls_port_range_end: 5369
+room:
+  enabled_codecs:
+    - mime: audio/opus
+    - mime: video/VP8
+      fmtp: profile-id=0
